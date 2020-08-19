@@ -60,7 +60,7 @@ U nastavku slijedi popis cijena usluga izrade aplikacije za koje smatramo da su 
 Marija Arki
 
 ## 1.5. Ponuda naručitelju
-Ponudu smo izradili na temelju dogovorenih usluga koje su nužne kako bi ispunili korisničke zahtjeve i uspješno izradili aplikaciju. Na kraju ovog dokumenta nalazi se cjenik koji uključuje sljedeće usluge: izrada plana projekta, izrada dokumentacije, modeliranje te uslugu izrade aplikacije. Navedeni dokument možete pronaći ovdje: [[https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Documentation/Ponuda.pdf]]     
+Ponudu smo izradili na temelju dogovorenih usluga koje su nužne kako bi ispunili korisničke zahtjeve i uspješno izradili aplikaciju. Na kraju ovog dokumenta nalazi se cjenik koji uključuje sljedeće usluge: izrada plana projekta, izrada dokumentacije, modeliranje te uslugu izrade aplikacije. Navedeni dokument možete pronaći ovdje: [[https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Documentation/Ponuda.pdf]]     
 Petra Banić
 
 
