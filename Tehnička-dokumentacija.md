@@ -68,13 +68,13 @@ U nastavku će biti prikazani ER dijagram i UML dijagram koji nam daju detaljan 
 
 #### 2.2.1.1. ER dijagram
 ER dijagram nam služi kako bi detaljno prikazali kao će izgledati struktura baze podataka koju ćemo koristiti prilikom izrade same aplikacije.
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/Apoteka ER.png"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/Apoteka ER.png"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/Apoteka ER.png"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/Apoteka ER.png"></a>
  
 Erik Baukovac
 
 #### 2.2.1.2. UML dijagram
 UML dijagram odnosno dijagram klasa prikazuje nam postojanje klasa i njihov međuodnos prilikom logičkog oblikovanja sustava. 
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/Apoteka UML.png"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/Apoteka UML.png"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/Apoteka UML.png"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/Apoteka UML.png"></a>
 
 Erik Baukovac
 
@@ -106,9 +106,9 @@ Glavni scenarij za prijavu:
 4. Ako je korisnik unio točne podatke (provjerava se posjeduje li korisnički račun) korisniku je dopušten pristup u aplikaciju te mu se prikazuje poruka o uspješnoj prijavi
 5. Ako je korisnik unio pogrešne podatke ili ne posjeduje korisnički račun, odmah mu se prikazuje poruka o pogrešnom unosu 
 
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/RegistracijaPrijavaUseCase.png"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/RegistracijaPrijavaUseCase.png"></a>
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/RegistracijaDijagramSlijeda.png"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/RegistracijaDijagramSlijeda.png"></a>
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/PrijavaDijagramSlijeda.png"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/PrijavaDijagramSlijeda.png"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/RegistracijaPrijavaUseCase.png"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/RegistracijaPrijavaUseCase.png"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/RegistracijaDijagramSlijeda.png"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/RegistracijaDijagramSlijeda.png"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/PrijavaDijagramSlijeda.png"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/PrijavaDijagramSlijeda.png"></a>
 
 Petra Banić
 
@@ -116,20 +116,20 @@ Petra Banić
 Ovo poglavlje opisuje rad aplikacije s loyalty opcijama i karticama kroz dijagrame aktivnosti i dijagrame slučajeva korištenja.  
 
 **Izrada Loyalty opcije**
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/IzradaLoyaltyOpcije.png"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/IzradaLoyaltyOpcije.png"></a>
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/IzrLoyOpcijeDijAkt.png"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/IzrLoyOpcijeDijAkt.png"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/IzradaLoyaltyOpcije.png"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/IzradaLoyaltyOpcije.png"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/IzrLoyOpcijeDijAkt.png"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/IzrLoyOpcijeDijAkt.png"></a>
 
 **Ažuriranje i brisanje Loyalty opcije**
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/AžuriranjeBrisanjeLoyaltyOpcije.png"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/AžuriranjeBrisanjeLoyaltyOpcije.png"></a>
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/AzurBrisLoyOpcijeDijAkt.png"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/AzurBrisLoyOpcijeDijAkt.png"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/AžuriranjeBrisanjeLoyaltyOpcije.png"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/AžuriranjeBrisanjeLoyaltyOpcije.png"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/AzurBrisLoyOpcijeDijAkt.png"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/AzurBrisLoyOpcijeDijAkt.png"></a>
 
 **Izrada Loyalty kartice**
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/IzradaLoyaltyKatrice(1).png"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/IzradaLoyaltyKatrice(1).png"></a>
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/IzrLoyKarticeDijAkt.png"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/IzrLoyKarticeDijAkt.png"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/IzradaLoyaltyKatrice(1).png"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/IzradaLoyaltyKatrice(1).png"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/IzrLoyKarticeDijAkt.png"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/IzrLoyKarticeDijAkt.png"></a>
 
 **Ažuriranje i brisanje Loyalty kartice**
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/AžuriranjeBrisanjeLoyaltyKatrice(1).png"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/AžuriranjeBrisanjeLoyaltyKatrice(1).png"></a>
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/AzurBrisLoyKarticeDijAkt.png"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/AzurBrisLoyKarticeDijAkt.png"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/AžuriranjeBrisanjeLoyaltyKatrice(1).png"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/AžuriranjeBrisanjeLoyaltyKatrice(1).png"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/AzurBrisLoyKarticeDijAkt.png"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/AzurBrisLoyKarticeDijAkt.png"></a>
 
 Petra Banić
 
@@ -137,24 +137,24 @@ Petra Banić
 Ovo poglavlje opisuje rad aplikacije s lijekovima kroz dijagrame slijeda i slučajeve korištenja.  
 
 **Unos novih lijekova**
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/UnosLijekovaUseCase.png"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/UnosLijekovaUseCase.png"></a>
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/UnosLijekovaSequenceDiagram.png"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/UnosLijekovaSequenceDiagram.png"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/UnosLijekovaUseCase.png"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/UnosLijekovaUseCase.png"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/UnosLijekovaSequenceDiagram.png"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/UnosLijekovaSequenceDiagram.png"></a>
 
 **Ažuriranje podataka o lijekovima**
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/AzuriranjeLijekovaUseCase.PNG"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/AzuriranjeLijekovaUseCase.PNG"></a>
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/AzuriranjeLijekovaSequenceDiagram.PNG"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/AzuriranjeLijekovaSequenceDiagram.PNG"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/AzuriranjeLijekovaUseCase.PNG"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/AzuriranjeLijekovaUseCase.PNG"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/AzuriranjeLijekovaSequenceDiagram.PNG"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/AzuriranjeLijekovaSequenceDiagram.PNG"></a>
 
 **Brisanje lijekova**
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/BrisanjeLijekovaUseCase.PNG"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/BrisanjeLijekovaUseCase.PNG"></a>
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/BrisanjeLijekovaSequenceDiagram.PNG"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/BrisanjeLijekovaSequenceDiagram.PNG"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/BrisanjeLijekovaUseCase.PNG"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/BrisanjeLijekovaUseCase.PNG"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/BrisanjeLijekovaSequenceDiagram.PNG"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/BrisanjeLijekovaSequenceDiagram.PNG"></a>
 
 **Rezervacija lijekova**
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/RezervacijaLijekovaUseCase.PNG"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/RezervacijaLijekovaUseCase.PNG"></a>
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/RezervacijaLijekovaSequenceDiagram.PNG"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/RezervacijaLijekovaSequenceDiagram.PNG"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/RezervacijaLijekovaUseCase.PNG"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/RezervacijaLijekovaUseCase.PNG"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/RezervacijaLijekovaSequenceDiagram.PNG"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/RezervacijaLijekovaSequenceDiagram.PNG"></a>
 
 **Nabava lijekova**
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/NarudzbaLijekovaUseCase.PNG"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/NarudzbaLijekovaUseCase.PNG"></a>
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/NarudzbaLijekovaSequenceDiagram.PNG"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/NarudzbaLijekovaSequenceDiagram.PNG"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/NarudzbaLijekovaUseCase.PNG"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/NarudzbaLijekovaUseCase.PNG"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/NarudzbaLijekovaSequenceDiagram.PNG"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/NarudzbaLijekovaSequenceDiagram.PNG"></a>
        
 Erik Baukovac
 
@@ -162,16 +162,16 @@ Erik Baukovac
 Ovo poglavlje opisuje rad aplikacije sa strankama kroz dijagrame slijeda i slučajeve korištenja.   
 
 **Unos novih dobavljača**
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/UnosDobavljacaUseCase.PNG"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/UnosDobavljacaUseCase.PNG"></a>
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/UnosDobavljacaSequenceDiagram.PNG"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/UnosDobavljacaSequenceDiagram.PNG"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/UnosDobavljacaUseCase.PNG"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/UnosDobavljacaUseCase.PNG"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/UnosDobavljacaSequenceDiagram.PNG"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/UnosDobavljacaSequenceDiagram.PNG"></a>
 
 **Ažuriranje podataka o dobavljačima**
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/AzuriranjeDobavljacaUseCase.PNG"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/AzuriranjeDobavljacaUseCase.PNG"></a>
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/AzuriranjeDobavljacaSequenceDiagram.PNG"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/AzuriranjeDobavljacaSequenceDiagram.PNG"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/AzuriranjeDobavljacaUseCase.PNG"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/AzuriranjeDobavljacaUseCase.PNG"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/AzuriranjeDobavljacaSequenceDiagram.PNG"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/AzuriranjeDobavljacaSequenceDiagram.PNG"></a>
 
 **Brisanje dobavljača**
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/BrisanjeDobavljacaUseCase.PNG"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/BrisanjeDobavljacaUseCase.PNG"></a>
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/BrisanjeDobavljacaSequenceDiagram.PNG"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/BrisanjeDobavljacaSequenceDiagram.PNG"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/BrisanjeDobavljacaUseCase.PNG"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/BrisanjeDobavljacaUseCase.PNG"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/BrisanjeDobavljacaSequenceDiagram.PNG"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/BrisanjeDobavljacaSequenceDiagram.PNG"></a>
 
 Erik Baukovac
 
@@ -179,16 +179,16 @@ Erik Baukovac
 Ovo poglavlje opisuje rad aplikacije sa zaposelnicima kroz dijagrame slijeda i slučajeve korištenja.  
 
 **Unos novih zaposlenika**
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/UnosZaposlenikaUseCase.PNG"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/UnosZaposlenikaUseCase.PNG"></a>
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/UnosZaposlenikaSequenceDiagram.PNG"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/UnosZaposlenikaSequenceDiagram.PNG"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/UnosZaposlenikaUseCase.PNG"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/UnosZaposlenikaUseCase.PNG"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/UnosZaposlenikaSequenceDiagram.PNG"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/UnosZaposlenikaSequenceDiagram.PNG"></a>
 
 **Ažuriranje podataka o zaposlenicima**
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/AzuriranjeZaposlenikaUseCase.PNG"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/AzuriranjeZaposlenikaUseCase.PNG"></a>
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/AzuriranjeZaposlenikaSequenceDiagram.PNG"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/AzuriranjeZaposlenikaSequenceDiagram.PNG"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/AzuriranjeZaposlenikaUseCase.PNG"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/AzuriranjeZaposlenikaUseCase.PNG"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/AzuriranjeZaposlenikaSequenceDiagram.PNG"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/AzuriranjeZaposlenikaSequenceDiagram.PNG"></a>
 
 **Brisanje zaposlenika**
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/BrisanjeZaposlenikaUseCase.PNG"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/BrisanjeZaposlenikaUseCase.PNG"></a>
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/BrisanjeZaposlenikaSequenceDiagram.PNG"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/BrisanjeZaposlenikaSequenceDiagram.PNG"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/BrisanjeZaposlenikaUseCase.PNG"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/BrisanjeZaposlenikaUseCase.PNG"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/BrisanjeZaposlenikaSequenceDiagram.PNG"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/BrisanjeZaposlenikaSequenceDiagram.PNG"></a>
 
 Erik Baukovac
 
@@ -197,9 +197,9 @@ Administrator ima mogućnosti kreiranja apoteke, upravljanja podacima te pristup
 Ukoliko administrator upravlja nekim podacima, bilo da su to podaci zaposlenika, loyalti pogodnostima ili apoteke, tada se promjena ažurira ako je unesene podatke spremio.
 
 **Kreiranje apoteke i upravljanje ostalim podacima tvrtke**
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/AdministriranjeUseCase.png"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/AdministriranjeUseCase.png"></a>
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/ADKreiraj apoteku.png"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/ADKreiraj apoteku.png"></a>
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/ADUpravljaj podacima.png"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/ADUpravljaj podacima.png"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/AdministriranjeUseCase.png"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/AdministriranjeUseCase.png"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/ADKreiraj apoteku.png"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/ADKreiraj apoteku.png"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/ADUpravljaj podacima.png"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/ADUpravljaj podacima.png"></a>
 
 Marija Arki
 
@@ -208,15 +208,15 @@ Zaposlenik ima mogućnosti izdavanja, storniranja i pregledavanja računa te pri
 Ukoliko zaposlenik odabere pregled računa, iz baze podataka aplikacija povuče unesene podatke.
 
 **Kreiranje, izdavanje, pregled i storniranje računa**
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/RačunUseCase.png"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/RačunUseCase.png"></a>   
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/ADIzdaj i storniraj račun.png"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/ADIzdaj i storniraj račun.png"></a>   
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/ADPregled računa.png"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/ADPregled računa.png"></a>   
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/RačunUseCase.png"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/RačunUseCase.png"></a>   
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/ADIzdaj i storniraj račun.png"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/ADIzdaj i storniraj račun.png"></a>   
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/ADPregled računa.png"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/ADPregled računa.png"></a>   
 
 Marija Arki
 
 #### 2.2.2.8. Pristup izvješću
 Posljednja akcija koju administrator i zaposlenik mogu poduzeti je pristupanje izvješću. Tada aplikacija generira odabrano izvješće iz baze podataka.
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/ADPristupanje izvješću.png"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/ADPristupanje izvješću.png"></a>       
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/ADPristupanje izvješću.png"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/ADPristupanje izvješću.png"></a>       
 
 Marija Arki
 
