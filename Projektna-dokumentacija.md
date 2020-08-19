@@ -25,8 +25,8 @@ Erik Baukovac | ebaukovac@foi.hr    | 0016133052 | ErikBaukovac
 Marija Arki
 ## 1.2. Terminski plan projekta
 Terminski plan projekta je izrađen u alatu Microsoft Project 2019 i sadrži okviran plan trajanja svake faze.
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Documentation/Vremenik.png"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Documentation/Vremenik.png"></a>
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/Gant.PNG"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Dijagrami/Gant.PNG"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Documentation/Vremenik.png"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Documentation/Vremenik.png"></a>
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/Gant.PNG"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Dijagrami/Gant.PNG"></a>
 
 Član | Workload (u satima)| 
 ------ | ----- | 
@@ -56,7 +56,7 @@ F11 | Analiza | Sustav svako jutro automatski šalje mail sa popisom lijekova ko
 Petra Banić
 ## 1.4. Proračun i budžet projekta
 U nastavku slijedi popis cijena usluga izrade aplikacije za koje smatramo da su prikladne na temelju našeg poslovnog sastanka. Budžet projekta iznosi **114.671,25 HRK**, do čega smo došli na temelju popisa svih aktivnosti potrebnih za realizaciju projekta.
-<a href="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Documentation/Troškovnik.jpg"><img src="https://github.com/foivz/r20-marki-pbanic-ebaukovac/blob/master/Documentation/Troškovnik.jpg"></a>       
+<a href="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Documentation/Troškovnik.jpg"><img src="https://github.com/ErikBaukovac/PI-Apoteka/blob/master/Documentation/Troškovnik.jpg"></a>       
 Marija Arki
 
 ## 1.5. Ponuda naručitelju
